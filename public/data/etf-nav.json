@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T19:36:30.734212+00:00",
+  "generatedAt": "2026-12-02T08:11:42.867295+00:00",
   "source": "TWSE ETF e添富",
   "etfs": {
     "0050": {
@@ -519,19 +519,27 @@
           "marketPrice": 92.4,
           "nav": 92.72,
           "premiumDiscountPercent": -0.35
+        },
+        {
+          "date": "2026-11-30",
+          "marketPrice": 96.9,
+          "nav": 97.19,
+          "premiumDiscountPercent": -0.3
+        },
+        {
+          "date": "2026-12-01",
+          "marketPrice": 97.9,
+          "nav": 97.9,
+          "premiumDiscountPercent": 0
         }
       ],
       "latest": {
-        "date": "2026-11-27",
-        "marketPrice": 92.4,
-        "nav": 92.72,
-        "premiumDiscountPercent": -0.35
+        "date": "2026-12-01",
+        "marketPrice": 97.9,
+        "nav": 97.9,
+        "premiumDiscountPercent": 0
       },
       "monthlyAum": [
-        {
-          "count": 9423.45,
-          "date": "Nov"
-        },
         {
           "count": 10184.46,
           "date": "Dec"
@@ -575,6 +583,10 @@
         {
           "count": 24556.07,
           "date": "Oct"
+        },
+        {
+          "count": 25828.12,
+          "date": "Nov"
         }
       ]
     },
@@ -1089,19 +1101,33 @@
           "marketPrice": 45.31,
           "nav": 44.82,
           "premiumDiscountPercent": 1.09
+        },
+        {
+          "date": "2026-11-27",
+          "marketPrice": 46.6,
+          "nav": 47.57,
+          "premiumDiscountPercent": -2.04
+        },
+        {
+          "date": "2026-11-30",
+          "marketPrice": 48.2,
+          "nav": 49.15,
+          "premiumDiscountPercent": -1.93
+        },
+        {
+          "date": "2026-12-01",
+          "marketPrice": 49.33,
+          "nav": 50.3,
+          "premiumDiscountPercent": -1.93
         }
       ],
       "latest": {
-        "date": "2026-11-26",
-        "marketPrice": 45.31,
-        "nav": 44.82,
-        "premiumDiscountPercent": 1.09
+        "date": "2026-12-01",
+        "marketPrice": 49.33,
+        "nav": 50.3,
+        "premiumDiscountPercent": -1.93
       },
       "monthlyAum": [
-        {
-          "count": 28.78,
-          "date": "Nov"
-        },
         {
           "count": 26.99,
           "date": "Dec"
@@ -1145,6 +1171,10 @@
         {
           "count": 59.32,
           "date": "Oct"
+        },
+        {
+          "count": 51.59,
+          "date": "Nov"
         }
       ]
     },
@@ -1665,19 +1695,27 @@
           "marketPrice": 44.8,
           "nav": 44.88,
           "premiumDiscountPercent": -0.18
+        },
+        {
+          "date": "2026-11-30",
+          "marketPrice": 47.61,
+          "nav": 47.75,
+          "premiumDiscountPercent": -0.29
+        },
+        {
+          "date": "2026-12-01",
+          "marketPrice": 49.05,
+          "nav": 48.85,
+          "premiumDiscountPercent": 0.41
         }
       ],
       "latest": {
-        "date": "2026-11-27",
-        "marketPrice": 44.8,
-        "nav": 44.88,
-        "premiumDiscountPercent": -0.18
+        "date": "2026-12-01",
+        "marketPrice": 49.05,
+        "nav": 48.85,
+        "premiumDiscountPercent": 0.41
       },
       "monthlyAum": [
-        {
-          "count": 121.87,
-          "date": "Nov"
-        },
         {
           "count": 127.95,
           "date": "Dec"
@@ -1721,6 +1759,10 @@
         {
           "count": 509.89,
           "date": "Oct"
+        },
+        {
+          "count": 502.57,
+          "date": "Nov"
         }
       ]
     },
@@ -2241,19 +2283,27 @@
           "marketPrice": 208,
           "nav": 208.61,
           "premiumDiscountPercent": -0.29
+        },
+        {
+          "date": "2026-11-30",
+          "marketPrice": 217.35,
+          "nav": 218.68,
+          "premiumDiscountPercent": -0.61
+        },
+        {
+          "date": "2026-12-01",
+          "marketPrice": 220.3,
+          "nav": 220.27,
+          "premiumDiscountPercent": 0.01
         }
       ],
       "latest": {
-        "date": "2026-11-27",
-        "marketPrice": 208,
-        "nav": 208.61,
-        "premiumDiscountPercent": -0.29
+        "date": "2026-12-01",
+        "marketPrice": 220.3,
+        "nav": 220.27,
+        "premiumDiscountPercent": 0.01
       },
       "monthlyAum": [
-        {
-          "count": 2715.15,
-          "date": "Nov"
-        },
         {
           "count": 2897.83,
           "date": "Dec"
@@ -2297,6 +2347,10 @@
         {
           "count": 4543.89,
           "date": "Oct"
+        },
+        {
+          "count": 4301.44,
+          "date": "Nov"
         }
       ]
     },
@@ -2811,13 +2865,37 @@
           "marketPrice": 13.71,
           "nav": 13.63,
           "premiumDiscountPercent": 0.59
+        },
+        {
+          "date": "2026-11-27",
+          "marketPrice": 13.67,
+          "nav": 13.68,
+          "premiumDiscountPercent": -0.07
+        },
+        {
+          "date": "2026-11-30",
+          "marketPrice": 14.21,
+          "nav": 14.27,
+          "premiumDiscountPercent": -0.42
+        },
+        {
+          "date": "2026-12-01",
+          "marketPrice": 14.4,
+          "nav": 14.38,
+          "premiumDiscountPercent": 0.14
+        },
+        {
+          "date": "2026-12-02",
+          "marketPrice": 14.27,
+          "nav": 14.28,
+          "premiumDiscountPercent": -0.07
         }
       ],
       "latest": {
-        "date": "2026-11-26",
-        "marketPrice": 13.71,
-        "nav": 13.63,
-        "premiumDiscountPercent": 0.59
+        "date": "2026-12-02",
+        "marketPrice": 14.27,
+        "nav": 14.28,
+        "premiumDiscountPercent": -0.07
       },
       "monthlyAum": [
         {
@@ -2855,6 +2933,10 @@
         {
           "count": 2152.31,
           "date": "Oct"
+        },
+        {
+          "count": 2238.19,
+          "date": "Nov"
         }
       ]
     },
@@ -3375,19 +3457,27 @@
           "marketPrice": 50.3,
           "nav": 50.31,
           "premiumDiscountPercent": -0.02
+        },
+        {
+          "date": "2026-11-30",
+          "marketPrice": 53.65,
+          "nav": 53.72,
+          "premiumDiscountPercent": -0.13
+        },
+        {
+          "date": "2026-12-01",
+          "marketPrice": 56.15,
+          "nav": 55.95,
+          "premiumDiscountPercent": 0.36
         }
       ],
       "latest": {
-        "date": "2026-11-27",
-        "marketPrice": 50.3,
-        "nav": 50.31,
-        "premiumDiscountPercent": -0.02
+        "date": "2026-12-01",
+        "marketPrice": 56.15,
+        "nav": 55.95,
+        "premiumDiscountPercent": 0.36
       },
       "monthlyAum": [
-        {
-          "count": 67.4,
-          "date": "Nov"
-        },
         {
           "count": 64.81,
           "date": "Dec"
@@ -3431,6 +3521,10 @@
         {
           "count": 41.01,
           "date": "Oct"
+        },
+        {
+          "count": 33.56,
+          "date": "Nov"
         }
       ]
     },
@@ -3903,19 +3997,33 @@
           "marketPrice": 65.85,
           "nav": 64.4,
           "premiumDiscountPercent": 2.25
+        },
+        {
+          "date": "2026-11-27",
+          "marketPrice": 67.45,
+          "nav": 67.02,
+          "premiumDiscountPercent": 0.64
+        },
+        {
+          "date": "2026-11-30",
+          "marketPrice": 68.6,
+          "nav": 68.8,
+          "premiumDiscountPercent": -0.29
+        },
+        {
+          "date": "2026-12-01",
+          "marketPrice": 69.35,
+          "nav": 72.07,
+          "premiumDiscountPercent": -3.77
         }
       ],
       "latest": {
-        "date": "2026-11-26",
-        "marketPrice": 65.85,
-        "nav": 64.4,
-        "premiumDiscountPercent": 2.25
+        "date": "2026-12-01",
+        "marketPrice": 69.35,
+        "nav": 72.07,
+        "premiumDiscountPercent": -3.77
       },
       "monthlyAum": [
-        {
-          "count": 274.69,
-          "date": "Nov"
-        },
         {
           "count": 272.91,
           "date": "Dec"
@@ -3959,6 +4067,10 @@
         {
           "count": 781.97,
           "date": "Oct"
+        },
+        {
+          "count": 710.05,
+          "date": "Nov"
         }
       ]
     }
