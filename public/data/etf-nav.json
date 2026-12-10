@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:01:34.392269+00:00",
+  "generatedAt": "2026-12-10T01:03:12.934767+00:00",
   "source": "TWSE ETF e添富",
   "etfs": {
     "0050": {
@@ -561,13 +561,19 @@
           "marketPrice": 91.3,
           "nav": 91.23,
           "premiumDiscountPercent": 0.08
+        },
+        {
+          "date": "2026-12-09",
+          "marketPrice": 90.45,
+          "nav": 90.44,
+          "premiumDiscountPercent": 0.01
         }
       ],
       "latest": {
-        "date": "2026-12-08",
-        "marketPrice": 91.3,
-        "nav": 91.23,
-        "premiumDiscountPercent": 0.08
+        "date": "2026-12-09",
+        "marketPrice": 90.45,
+        "nav": 90.44,
+        "premiumDiscountPercent": 0.01
       },
       "monthlyAum": [
         {
@@ -1173,13 +1179,25 @@
           "marketPrice": 48.77,
           "nav": 48.41,
           "premiumDiscountPercent": 0.74
+        },
+        {
+          "date": "2026-12-08",
+          "marketPrice": 48.78,
+          "nav": 49.08,
+          "premiumDiscountPercent": -0.61
+        },
+        {
+          "date": "2026-12-09",
+          "marketPrice": 48.48,
+          "nav": 49.83,
+          "premiumDiscountPercent": -2.71
         }
       ],
       "latest": {
-        "date": "2026-12-07",
-        "marketPrice": 48.77,
-        "nav": 48.41,
-        "premiumDiscountPercent": 0.74
+        "date": "2026-12-09",
+        "marketPrice": 48.48,
+        "nav": 49.83,
+        "premiumDiscountPercent": -2.71
       },
       "monthlyAum": [
         {
@@ -1791,13 +1809,19 @@
           "marketPrice": 45.38,
           "nav": 45.25,
           "premiumDiscountPercent": 0.29
+        },
+        {
+          "date": "2026-12-09",
+          "marketPrice": 44.4,
+          "nav": 44.41,
+          "premiumDiscountPercent": -0.02
         }
       ],
       "latest": {
-        "date": "2026-12-08",
-        "marketPrice": 45.38,
-        "nav": 45.25,
-        "premiumDiscountPercent": 0.29
+        "date": "2026-12-09",
+        "marketPrice": 44.4,
+        "nav": 44.41,
+        "premiumDiscountPercent": -0.02
       },
       "monthlyAum": [
         {
@@ -2409,13 +2433,19 @@
           "marketPrice": 205.8,
           "nav": 205.26,
           "premiumDiscountPercent": 0.26
+        },
+        {
+          "date": "2026-12-09",
+          "marketPrice": 203.1,
+          "nav": 203.48,
+          "premiumDiscountPercent": -0.19
         }
       ],
       "latest": {
-        "date": "2026-12-08",
-        "marketPrice": 205.8,
-        "nav": 205.26,
-        "premiumDiscountPercent": 0.26
+        "date": "2026-12-09",
+        "marketPrice": 203.1,
+        "nav": 203.48,
+        "premiumDiscountPercent": -0.19
       },
       "monthlyAum": [
         {
@@ -3027,13 +3057,19 @@
           "marketPrice": 13.47,
           "nav": 13.44,
           "premiumDiscountPercent": 0.22
+        },
+        {
+          "date": "2026-12-09",
+          "marketPrice": 13.31,
+          "nav": 13.3,
+          "premiumDiscountPercent": 0.08
         }
       ],
       "latest": {
-        "date": "2026-12-08",
-        "marketPrice": 13.47,
-        "nav": 13.44,
-        "premiumDiscountPercent": 0.22
+        "date": "2026-12-09",
+        "marketPrice": 13.31,
+        "nav": 13.3,
+        "premiumDiscountPercent": 0.08
       },
       "monthlyAum": [
         {
@@ -3637,13 +3673,19 @@
           "marketPrice": 53.7,
           "nav": 54.19,
           "premiumDiscountPercent": -0.9
+        },
+        {
+          "date": "2026-12-09",
+          "marketPrice": 53.65,
+          "nav": 53.49,
+          "premiumDiscountPercent": 0.3
         }
       ],
       "latest": {
-        "date": "2026-12-08",
-        "marketPrice": 53.7,
-        "nav": 54.19,
-        "premiumDiscountPercent": -0.9
+        "date": "2026-12-09",
+        "marketPrice": 53.65,
+        "nav": 53.49,
+        "premiumDiscountPercent": 0.3
       },
       "monthlyAum": [
         {
@@ -4207,13 +4249,25 @@
           "marketPrice": 67.05,
           "nav": 65.63,
           "premiumDiscountPercent": 2.16
+        },
+        {
+          "date": "2026-12-08",
+          "marketPrice": 66.95,
+          "nav": 65.23,
+          "premiumDiscountPercent": 2.64
+        },
+        {
+          "date": "2026-12-09",
+          "marketPrice": 64.25,
+          "nav": 67.48,
+          "premiumDiscountPercent": -4.79
         }
       ],
       "latest": {
-        "date": "2026-12-07",
-        "marketPrice": 67.05,
-        "nav": 65.63,
-        "premiumDiscountPercent": 2.16
+        "date": "2026-12-09",
+        "marketPrice": 64.25,
+        "nav": 67.48,
+        "premiumDiscountPercent": -4.79
       },
       "monthlyAum": [
         {
