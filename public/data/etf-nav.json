@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:02:33.298842+00:00",
+  "generatedAt": "2027-01-01T18:26:33.618391+00:00",
   "source": "TWSE ETF e添富",
   "etfs": {
     "0050": {
@@ -657,10 +657,190 @@
           "marketPrice": 90.9,
           "nav": 90.91,
           "premiumDiscountPercent": -0.01
+        },
+        {
+          "date": "2027-11-19",
+          "marketPrice": 90.2,
+          "nav": 90.05,
+          "premiumDiscountPercent": 0.17
+        },
+        {
+          "date": "2027-11-20",
+          "marketPrice": 84.45,
+          "nav": 84.67,
+          "premiumDiscountPercent": -0.26
+        },
+        {
+          "date": "2027-11-23",
+          "marketPrice": 87,
+          "nav": 86.57,
+          "premiumDiscountPercent": 0.5
+        },
+        {
+          "date": "2027-11-24",
+          "marketPrice": 95.7,
+          "nav": 94.88,
+          "premiumDiscountPercent": 0.86
+        },
+        {
+          "date": "2027-11-25",
+          "marketPrice": 90.3,
+          "nav": 90.45,
+          "premiumDiscountPercent": -0.17
+        },
+        {
+          "date": "2027-11-26",
+          "marketPrice": 92.85,
+          "nav": 92.09,
+          "premiumDiscountPercent": 0.83
+        },
+        {
+          "date": "2027-11-27",
+          "marketPrice": 92.4,
+          "nav": 92.72,
+          "premiumDiscountPercent": -0.35
+        },
+        {
+          "date": "2027-11-30",
+          "marketPrice": 96.9,
+          "nav": 97.19,
+          "premiumDiscountPercent": -0.3
+        },
+        {
+          "date": "2027-12-01",
+          "marketPrice": 97.9,
+          "nav": 97.9,
+          "premiumDiscountPercent": 0
+        },
+        {
+          "date": "2027-12-02",
+          "marketPrice": 97.3,
+          "nav": 97.62,
+          "premiumDiscountPercent": -0.33
+        },
+        {
+          "date": "2027-12-03",
+          "marketPrice": 99.2,
+          "nav": 99.08,
+          "premiumDiscountPercent": 0.12
+        },
+        {
+          "date": "2027-12-04",
+          "marketPrice": 96.4,
+          "nav": 96.44,
+          "premiumDiscountPercent": -0.04
+        },
+        {
+          "date": "2027-12-07",
+          "marketPrice": 91.65,
+          "nav": 91.31,
+          "premiumDiscountPercent": 0.37
+        },
+        {
+          "date": "2027-12-08",
+          "marketPrice": 91.3,
+          "nav": 91.23,
+          "premiumDiscountPercent": 0.08
+        },
+        {
+          "date": "2027-12-09",
+          "marketPrice": 90.45,
+          "nav": 90.44,
+          "premiumDiscountPercent": 0.01
+        },
+        {
+          "date": "2027-12-10",
+          "marketPrice": 91.1,
+          "nav": 90.91,
+          "premiumDiscountPercent": 0.21
+        },
+        {
+          "date": "2027-12-11",
+          "marketPrice": 86.15,
+          "nav": 86.05,
+          "premiumDiscountPercent": 0.12
+        },
+        {
+          "date": "2027-12-14",
+          "marketPrice": 87.05,
+          "nav": 86.97,
+          "premiumDiscountPercent": 0.09
+        },
+        {
+          "date": "2027-12-15",
+          "marketPrice": 85,
+          "nav": 84.68,
+          "premiumDiscountPercent": 0.38
+        },
+        {
+          "date": "2027-12-16",
+          "marketPrice": 86.5,
+          "nav": 86.27,
+          "premiumDiscountPercent": 0.27
+        },
+        {
+          "date": "2027-12-17",
+          "marketPrice": 89.95,
+          "nav": 89.55,
+          "premiumDiscountPercent": 0.45
+        },
+        {
+          "date": "2027-12-18",
+          "marketPrice": 90.0,
+          "nav": 90.19,
+          "premiumDiscountPercent": -0.21
+        },
+        {
+          "date": "2027-12-21",
+          "marketPrice": 93.15,
+          "nav": 92.95,
+          "premiumDiscountPercent": 0.22
+        },
+        {
+          "date": "2027-12-22",
+          "marketPrice": 90.45,
+          "nav": 90.53,
+          "premiumDiscountPercent": -0.09
+        },
+        {
+          "date": "2027-12-23",
+          "marketPrice": 87.05,
+          "nav": 86.96,
+          "premiumDiscountPercent": 0.1
+        },
+        {
+          "date": "2027-12-24",
+          "marketPrice": 89.25,
+          "nav": 89.08,
+          "premiumDiscountPercent": 0.19
+        },
+        {
+          "date": "2027-12-28",
+          "marketPrice": 88.85,
+          "nav": 88.81,
+          "premiumDiscountPercent": 0.05
+        },
+        {
+          "date": "2027-12-29",
+          "marketPrice": 90.8,
+          "nav": 90.74,
+          "premiumDiscountPercent": 0.07
+        },
+        {
+          "date": "2027-12-30",
+          "marketPrice": 91.5,
+          "nav": 91.65,
+          "premiumDiscountPercent": -0.16
+        },
+        {
+          "date": "2027-12-31",
+          "marketPrice": 90.9,
+          "nav": 90.91,
+          "premiumDiscountPercent": -0.01
         }
       ],
       "latest": {
-        "date": "2026-12-31",
+        "date": "2027-12-31",
         "marketPrice": 90.9,
         "nav": 90.91,
         "premiumDiscountPercent": -0.01
@@ -1365,10 +1545,184 @@
           "marketPrice": 51.3,
           "nav": 50.96,
           "premiumDiscountPercent": 0.67
+        },
+        {
+          "date": "2027-11-19",
+          "marketPrice": 47.48,
+          "nav": 46.45,
+          "premiumDiscountPercent": 2.22
+        },
+        {
+          "date": "2027-11-20",
+          "marketPrice": 44.92,
+          "nav": 43.32,
+          "premiumDiscountPercent": 3.69
+        },
+        {
+          "date": "2027-11-23",
+          "marketPrice": 44.17,
+          "nav": 44.94,
+          "premiumDiscountPercent": -1.71
+        },
+        {
+          "date": "2027-11-24",
+          "marketPrice": 45.67,
+          "nav": 44.2,
+          "premiumDiscountPercent": 3.33
+        },
+        {
+          "date": "2027-11-25",
+          "marketPrice": 43.38,
+          "nav": 44.82,
+          "premiumDiscountPercent": -3.21
+        },
+        {
+          "date": "2027-11-26",
+          "marketPrice": 45.31,
+          "nav": 44.82,
+          "premiumDiscountPercent": 1.09
+        },
+        {
+          "date": "2027-11-27",
+          "marketPrice": 46.6,
+          "nav": 47.57,
+          "premiumDiscountPercent": -2.04
+        },
+        {
+          "date": "2027-11-30",
+          "marketPrice": 48.2,
+          "nav": 49.15,
+          "premiumDiscountPercent": -1.93
+        },
+        {
+          "date": "2027-12-01",
+          "marketPrice": 49.33,
+          "nav": 50.3,
+          "premiumDiscountPercent": -1.93
+        },
+        {
+          "date": "2027-12-02",
+          "marketPrice": 49.85,
+          "nav": 50.33,
+          "premiumDiscountPercent": -0.95
+        },
+        {
+          "date": "2027-12-03",
+          "marketPrice": 51.1,
+          "nav": 51.73,
+          "premiumDiscountPercent": -1.22
+        },
+        {
+          "date": "2027-12-04",
+          "marketPrice": 49.96,
+          "nav": 49.66,
+          "premiumDiscountPercent": 0.6
+        },
+        {
+          "date": "2027-12-07",
+          "marketPrice": 48.77,
+          "nav": 48.41,
+          "premiumDiscountPercent": 0.74
+        },
+        {
+          "date": "2027-12-08",
+          "marketPrice": 48.78,
+          "nav": 49.08,
+          "premiumDiscountPercent": -0.61
+        },
+        {
+          "date": "2027-12-09",
+          "marketPrice": 48.48,
+          "nav": 49.83,
+          "premiumDiscountPercent": -2.71
+        },
+        {
+          "date": "2027-12-10",
+          "marketPrice": 49.19,
+          "nav": 49.26,
+          "premiumDiscountPercent": -0.14
+        },
+        {
+          "date": "2027-12-11",
+          "marketPrice": 47.98,
+          "nav": 48.76,
+          "premiumDiscountPercent": -1.6
+        },
+        {
+          "date": "2027-12-14",
+          "marketPrice": 48.9,
+          "nav": 48.45,
+          "premiumDiscountPercent": 0.93
+        },
+        {
+          "date": "2027-12-15",
+          "marketPrice": 48.39,
+          "nav": 48.29,
+          "premiumDiscountPercent": 0.21
+        },
+        {
+          "date": "2027-12-16",
+          "marketPrice": 48.19,
+          "nav": 47.71,
+          "premiumDiscountPercent": 1.01
+        },
+        {
+          "date": "2027-12-17",
+          "marketPrice": 47.77,
+          "nav": 48.94,
+          "premiumDiscountPercent": -2.39
+        },
+        {
+          "date": "2027-12-18",
+          "marketPrice": 48.34,
+          "nav": 51.37,
+          "premiumDiscountPercent": -5.9
+        },
+        {
+          "date": "2027-12-21",
+          "marketPrice": 51.75,
+          "nav": 52.84,
+          "premiumDiscountPercent": -2.06
+        },
+        {
+          "date": "2027-12-22",
+          "marketPrice": 52.7,
+          "nav": 52.12,
+          "premiumDiscountPercent": 1.11
+        },
+        {
+          "date": "2027-12-23",
+          "marketPrice": 51.35,
+          "nav": 51.53,
+          "premiumDiscountPercent": -0.35
+        },
+        {
+          "date": "2027-12-24",
+          "marketPrice": 51.5,
+          "nav": 51.37,
+          "premiumDiscountPercent": 0.25
+        },
+        {
+          "date": "2027-12-28",
+          "marketPrice": 50.75,
+          "nav": 50.53,
+          "premiumDiscountPercent": 0.44
+        },
+        {
+          "date": "2027-12-29",
+          "marketPrice": 50.9,
+          "nav": 51.33,
+          "premiumDiscountPercent": -0.84
+        },
+        {
+          "date": "2027-12-30",
+          "marketPrice": 51.3,
+          "nav": 50.96,
+          "premiumDiscountPercent": 0.67
         }
       ],
       "latest": {
-        "date": "2026-12-30",
+        "date": "2027-12-30",
         "marketPrice": 51.3,
         "nav": 50.96,
         "premiumDiscountPercent": 0.67
@@ -2079,10 +2433,190 @@
           "marketPrice": 44.45,
           "nav": 44.5,
           "premiumDiscountPercent": -0.11
+        },
+        {
+          "date": "2027-11-19",
+          "marketPrice": 43.28,
+          "nav": 43.38,
+          "premiumDiscountPercent": -0.23
+        },
+        {
+          "date": "2027-11-20",
+          "marketPrice": 39.62,
+          "nav": 40.0,
+          "premiumDiscountPercent": -0.95
+        },
+        {
+          "date": "2027-11-23",
+          "marketPrice": 42.22,
+          "nav": 41.84,
+          "premiumDiscountPercent": 0.91
+        },
+        {
+          "date": "2027-11-24",
+          "marketPrice": 46.44,
+          "nav": 45.89,
+          "premiumDiscountPercent": 1.2
+        },
+        {
+          "date": "2027-11-25",
+          "marketPrice": 43.26,
+          "nav": 43.33,
+          "premiumDiscountPercent": -0.16
+        },
+        {
+          "date": "2027-11-26",
+          "marketPrice": 45.12,
+          "nav": 44.8,
+          "premiumDiscountPercent": 0.71
+        },
+        {
+          "date": "2027-11-27",
+          "marketPrice": 44.8,
+          "nav": 44.88,
+          "premiumDiscountPercent": -0.18
+        },
+        {
+          "date": "2027-11-30",
+          "marketPrice": 47.61,
+          "nav": 47.75,
+          "premiumDiscountPercent": -0.29
+        },
+        {
+          "date": "2027-12-01",
+          "marketPrice": 49.05,
+          "nav": 48.85,
+          "premiumDiscountPercent": 0.41
+        },
+        {
+          "date": "2027-12-02",
+          "marketPrice": 47.86,
+          "nav": 48.02,
+          "premiumDiscountPercent": -0.33
+        },
+        {
+          "date": "2027-12-03",
+          "marketPrice": 49.66,
+          "nav": 49.51,
+          "premiumDiscountPercent": 0.3
+        },
+        {
+          "date": "2027-12-04",
+          "marketPrice": 48.06,
+          "nav": 48,
+          "premiumDiscountPercent": 0.13
+        },
+        {
+          "date": "2027-12-07",
+          "marketPrice": 45.2,
+          "nav": 45.16,
+          "premiumDiscountPercent": 0.09
+        },
+        {
+          "date": "2027-12-08",
+          "marketPrice": 45.38,
+          "nav": 45.25,
+          "premiumDiscountPercent": 0.29
+        },
+        {
+          "date": "2027-12-09",
+          "marketPrice": 44.4,
+          "nav": 44.41,
+          "premiumDiscountPercent": -0.02
+        },
+        {
+          "date": "2027-12-10",
+          "marketPrice": 45.19,
+          "nav": 45.07,
+          "premiumDiscountPercent": 0.27
+        },
+        {
+          "date": "2027-12-11",
+          "marketPrice": 41.61,
+          "nav": 41.93,
+          "premiumDiscountPercent": -0.76
+        },
+        {
+          "date": "2027-12-14",
+          "marketPrice": 42.1,
+          "nav": 42.1,
+          "premiumDiscountPercent": 0
+        },
+        {
+          "date": "2027-12-15",
+          "marketPrice": 40.92,
+          "nav": 40.81,
+          "premiumDiscountPercent": 0.27
+        },
+        {
+          "date": "2027-12-16",
+          "marketPrice": 42.29,
+          "nav": 42.27,
+          "premiumDiscountPercent": 0.05
+        },
+        {
+          "date": "2027-12-17",
+          "marketPrice": 44.5,
+          "nav": 44.29,
+          "premiumDiscountPercent": 0.47
+        },
+        {
+          "date": "2027-12-18",
+          "marketPrice": 44.22,
+          "nav": 44.27,
+          "premiumDiscountPercent": -0.11
+        },
+        {
+          "date": "2027-12-21",
+          "marketPrice": 45.84,
+          "nav": 45.72,
+          "premiumDiscountPercent": 0.26
+        },
+        {
+          "date": "2027-12-22",
+          "marketPrice": 44.56,
+          "nav": 44.46,
+          "premiumDiscountPercent": 0.22
+        },
+        {
+          "date": "2027-12-23",
+          "marketPrice": 42.11,
+          "nav": 42.08,
+          "premiumDiscountPercent": 0.07
+        },
+        {
+          "date": "2027-12-24",
+          "marketPrice": 43.11,
+          "nav": 42.93,
+          "premiumDiscountPercent": 0.42
+        },
+        {
+          "date": "2027-12-28",
+          "marketPrice": 42.8,
+          "nav": 42.78,
+          "premiumDiscountPercent": 0.05
+        },
+        {
+          "date": "2027-12-29",
+          "marketPrice": 44.41,
+          "nav": 44.4,
+          "premiumDiscountPercent": 0.02
+        },
+        {
+          "date": "2027-12-30",
+          "marketPrice": 44.57,
+          "nav": 44.63,
+          "premiumDiscountPercent": -0.13
+        },
+        {
+          "date": "2027-12-31",
+          "marketPrice": 44.45,
+          "nav": 44.5,
+          "premiumDiscountPercent": -0.11
         }
       ],
       "latest": {
-        "date": "2026-12-31",
+        "date": "2027-12-31",
         "marketPrice": 44.45,
         "nav": 44.5,
         "premiumDiscountPercent": -0.11
@@ -2793,10 +3327,190 @@
           "marketPrice": 204.15,
           "nav": 204.51,
           "premiumDiscountPercent": -0.18
+        },
+        {
+          "date": "2027-11-19",
+          "marketPrice": 202.65,
+          "nav": 202.61,
+          "premiumDiscountPercent": 0.02
+        },
+        {
+          "date": "2027-11-20",
+          "marketPrice": 189.8,
+          "nav": 190.51,
+          "premiumDiscountPercent": -0.37
+        },
+        {
+          "date": "2027-11-23",
+          "marketPrice": 195.55,
+          "nav": 194.79,
+          "premiumDiscountPercent": 0.39
+        },
+        {
+          "date": "2027-11-24",
+          "marketPrice": 215.1,
+          "nav": 213.48,
+          "premiumDiscountPercent": 0.76
+        },
+        {
+          "date": "2027-11-25",
+          "marketPrice": 203.15,
+          "nav": 203.5,
+          "premiumDiscountPercent": -0.17
+        },
+        {
+          "date": "2027-11-26",
+          "marketPrice": 208.75,
+          "nav": 207.19,
+          "premiumDiscountPercent": 0.75
+        },
+        {
+          "date": "2027-11-27",
+          "marketPrice": 208,
+          "nav": 208.61,
+          "premiumDiscountPercent": -0.29
+        },
+        {
+          "date": "2027-11-30",
+          "marketPrice": 217.35,
+          "nav": 218.68,
+          "premiumDiscountPercent": -0.61
+        },
+        {
+          "date": "2027-12-01",
+          "marketPrice": 220.3,
+          "nav": 220.27,
+          "premiumDiscountPercent": 0.01
+        },
+        {
+          "date": "2027-12-02",
+          "marketPrice": 219.5,
+          "nav": 219.64,
+          "premiumDiscountPercent": -0.06
+        },
+        {
+          "date": "2027-12-03",
+          "marketPrice": 223.25,
+          "nav": 222.92,
+          "premiumDiscountPercent": 0.15
+        },
+        {
+          "date": "2027-12-04",
+          "marketPrice": 217.3,
+          "nav": 216.99,
+          "premiumDiscountPercent": 0.14
+        },
+        {
+          "date": "2027-12-07",
+          "marketPrice": 206.3,
+          "nav": 205.44,
+          "premiumDiscountPercent": 0.42
+        },
+        {
+          "date": "2027-12-08",
+          "marketPrice": 205.8,
+          "nav": 205.26,
+          "premiumDiscountPercent": 0.26
+        },
+        {
+          "date": "2027-12-09",
+          "marketPrice": 203.1,
+          "nav": 203.48,
+          "premiumDiscountPercent": -0.19
+        },
+        {
+          "date": "2027-12-10",
+          "marketPrice": 205.65,
+          "nav": 204.54,
+          "premiumDiscountPercent": 0.54
+        },
+        {
+          "date": "2027-12-11",
+          "marketPrice": 193.7,
+          "nav": 193.61,
+          "premiumDiscountPercent": 0.05
+        },
+        {
+          "date": "2027-12-14",
+          "marketPrice": 195.95,
+          "nav": 195.68,
+          "premiumDiscountPercent": 0.14
+        },
+        {
+          "date": "2027-12-15",
+          "marketPrice": 191.4,
+          "nav": 190.51,
+          "premiumDiscountPercent": 0.47
+        },
+        {
+          "date": "2027-12-16",
+          "marketPrice": 194.25,
+          "nav": 194.1,
+          "premiumDiscountPercent": 0.08
+        },
+        {
+          "date": "2027-12-17",
+          "marketPrice": 202.15,
+          "nav": 201.49,
+          "premiumDiscountPercent": 0.33
+        },
+        {
+          "date": "2027-12-18",
+          "marketPrice": 202.55,
+          "nav": 202.92,
+          "premiumDiscountPercent": -0.18
+        },
+        {
+          "date": "2027-12-21",
+          "marketPrice": 209.8,
+          "nav": 209.12,
+          "premiumDiscountPercent": 0.33
+        },
+        {
+          "date": "2027-12-22",
+          "marketPrice": 203.55,
+          "nav": 203.67,
+          "premiumDiscountPercent": -0.06
+        },
+        {
+          "date": "2027-12-23",
+          "marketPrice": 196.15,
+          "nav": 195.65,
+          "premiumDiscountPercent": 0.26
+        },
+        {
+          "date": "2027-12-24",
+          "marketPrice": 200.95,
+          "nav": 200.4,
+          "premiumDiscountPercent": 0.27
+        },
+        {
+          "date": "2027-12-28",
+          "marketPrice": 199.9,
+          "nav": 199.8,
+          "premiumDiscountPercent": 0.05
+        },
+        {
+          "date": "2027-12-29",
+          "marketPrice": 204.3,
+          "nav": 204.14,
+          "premiumDiscountPercent": 0.08
+        },
+        {
+          "date": "2027-12-30",
+          "marketPrice": 205.9,
+          "nav": 206.2,
+          "premiumDiscountPercent": -0.15
+        },
+        {
+          "date": "2027-12-31",
+          "marketPrice": 204.15,
+          "nav": 204.51,
+          "premiumDiscountPercent": -0.18
         }
       ],
       "latest": {
-        "date": "2026-12-31",
+        "date": "2027-12-31",
         "marketPrice": 204.15,
         "nav": 204.51,
         "premiumDiscountPercent": -0.18
@@ -3507,10 +4221,190 @@
           "marketPrice": 13.3,
           "nav": 13.3,
           "premiumDiscountPercent": 0
+        },
+        {
+          "date": "2027-11-19",
+          "marketPrice": 13.5,
+          "nav": 13.46,
+          "premiumDiscountPercent": 0.3
+        },
+        {
+          "date": "2027-11-20",
+          "marketPrice": 12.6,
+          "nav": 12.62,
+          "premiumDiscountPercent": -0.16
+        },
+        {
+          "date": "2027-11-23",
+          "marketPrice": 12.88,
+          "nav": 12.84,
+          "premiumDiscountPercent": 0.31
+        },
+        {
+          "date": "2027-11-24",
+          "marketPrice": 14.16,
+          "nav": 14.02,
+          "premiumDiscountPercent": 1
+        },
+        {
+          "date": "2027-11-25",
+          "marketPrice": 13.32,
+          "nav": 13.32,
+          "premiumDiscountPercent": 0
+        },
+        {
+          "date": "2027-11-26",
+          "marketPrice": 13.71,
+          "nav": 13.63,
+          "premiumDiscountPercent": 0.59
+        },
+        {
+          "date": "2027-11-27",
+          "marketPrice": 13.67,
+          "nav": 13.68,
+          "premiumDiscountPercent": -0.07
+        },
+        {
+          "date": "2027-11-30",
+          "marketPrice": 14.21,
+          "nav": 14.27,
+          "premiumDiscountPercent": -0.42
+        },
+        {
+          "date": "2027-12-01",
+          "marketPrice": 14.4,
+          "nav": 14.38,
+          "premiumDiscountPercent": 0.14
+        },
+        {
+          "date": "2027-12-02",
+          "marketPrice": 14.27,
+          "nav": 14.28,
+          "premiumDiscountPercent": -0.07
+        },
+        {
+          "date": "2027-12-03",
+          "marketPrice": 14.52,
+          "nav": 14.5,
+          "premiumDiscountPercent": 0.14
+        },
+        {
+          "date": "2027-12-04",
+          "marketPrice": 14.15,
+          "nav": 14.12,
+          "premiumDiscountPercent": 0.21
+        },
+        {
+          "date": "2027-12-07",
+          "marketPrice": 13.48,
+          "nav": 13.43,
+          "premiumDiscountPercent": 0.37
+        },
+        {
+          "date": "2027-12-08",
+          "marketPrice": 13.47,
+          "nav": 13.44,
+          "premiumDiscountPercent": 0.22
+        },
+        {
+          "date": "2027-12-09",
+          "marketPrice": 13.31,
+          "nav": 13.3,
+          "premiumDiscountPercent": 0.08
+        },
+        {
+          "date": "2027-12-10",
+          "marketPrice": 13.42,
+          "nav": 13.39,
+          "premiumDiscountPercent": 0.22
+        },
+        {
+          "date": "2027-12-11",
+          "marketPrice": 12.71,
+          "nav": 12.71,
+          "premiumDiscountPercent": 0
+        },
+        {
+          "date": "2027-12-14",
+          "marketPrice": 12.84,
+          "nav": 12.81,
+          "premiumDiscountPercent": 0.23
+        },
+        {
+          "date": "2027-12-15",
+          "marketPrice": 12.51,
+          "nav": 12.48,
+          "premiumDiscountPercent": 0.24
+        },
+        {
+          "date": "2027-12-16",
+          "marketPrice": 12.75,
+          "nav": 12.7,
+          "premiumDiscountPercent": 0.39
+        },
+        {
+          "date": "2027-12-17",
+          "marketPrice": 13.22,
+          "nav": 13.16,
+          "premiumDiscountPercent": 0.46
+        },
+        {
+          "date": "2027-12-18",
+          "marketPrice": 13.2,
+          "nav": 13.19,
+          "premiumDiscountPercent": 0.08
+        },
+        {
+          "date": "2027-12-21",
+          "marketPrice": 13.6,
+          "nav": 13.56,
+          "premiumDiscountPercent": 0.29
+        },
+        {
+          "date": "2027-12-22",
+          "marketPrice": 13.23,
+          "nav": 13.22,
+          "premiumDiscountPercent": 0.08
+        },
+        {
+          "date": "2027-12-23",
+          "marketPrice": 12.75,
+          "nav": 12.75,
+          "premiumDiscountPercent": 0
+        },
+        {
+          "date": "2027-12-24",
+          "marketPrice": 13.05,
+          "nav": 13.03,
+          "premiumDiscountPercent": 0.15
+        },
+        {
+          "date": "2027-12-28",
+          "marketPrice": 12.96,
+          "nav": 12.96,
+          "premiumDiscountPercent": 0
+        },
+        {
+          "date": "2027-12-29",
+          "marketPrice": 13.3,
+          "nav": 13.27,
+          "premiumDiscountPercent": 0.23
+        },
+        {
+          "date": "2027-12-30",
+          "marketPrice": 13.38,
+          "nav": 13.39,
+          "premiumDiscountPercent": -0.07
+        },
+        {
+          "date": "2027-12-31",
+          "marketPrice": 13.3,
+          "nav": 13.3,
+          "premiumDiscountPercent": 0
         }
       ],
       "latest": {
-        "date": "2026-12-31",
+        "date": "2027-12-31",
         "marketPrice": 13.3,
         "nav": 13.3,
         "premiumDiscountPercent": 0
@@ -4217,10 +5111,190 @@
           "marketPrice": 51.9,
           "nav": 52.08,
           "premiumDiscountPercent": -0.35
+        },
+        {
+          "date": "2027-11-19",
+          "marketPrice": 50.35,
+          "nav": 50.27,
+          "premiumDiscountPercent": 0.16
+        },
+        {
+          "date": "2027-11-20",
+          "marketPrice": 46.25,
+          "nav": 46.12,
+          "premiumDiscountPercent": 0.28
+        },
+        {
+          "date": "2027-11-23",
+          "marketPrice": 47.82,
+          "nav": 47.59,
+          "premiumDiscountPercent": 0.48
+        },
+        {
+          "date": "2027-11-24",
+          "marketPrice": 52.6,
+          "nav": 51.46,
+          "premiumDiscountPercent": 2.22
+        },
+        {
+          "date": "2027-11-25",
+          "marketPrice": 47.58,
+          "nav": 47.74,
+          "premiumDiscountPercent": -0.34
+        },
+        {
+          "date": "2027-11-26",
+          "marketPrice": 50.9,
+          "nav": 50.8,
+          "premiumDiscountPercent": 0.2
+        },
+        {
+          "date": "2027-11-27",
+          "marketPrice": 50.3,
+          "nav": 50.31,
+          "premiumDiscountPercent": -0.02
+        },
+        {
+          "date": "2027-11-30",
+          "marketPrice": 53.65,
+          "nav": 53.72,
+          "premiumDiscountPercent": -0.13
+        },
+        {
+          "date": "2027-12-01",
+          "marketPrice": 56.15,
+          "nav": 55.95,
+          "premiumDiscountPercent": 0.36
+        },
+        {
+          "date": "2027-12-02",
+          "marketPrice": 55.5,
+          "nav": 55.58,
+          "premiumDiscountPercent": -0.14
+        },
+        {
+          "date": "2027-12-03",
+          "marketPrice": 58.15,
+          "nav": 58.36,
+          "premiumDiscountPercent": -0.36
+        },
+        {
+          "date": "2027-12-04",
+          "marketPrice": 56.8,
+          "nav": 57.01,
+          "premiumDiscountPercent": -0.37
+        },
+        {
+          "date": "2027-12-07",
+          "marketPrice": 53.7,
+          "nav": 53.54,
+          "premiumDiscountPercent": 0.3
+        },
+        {
+          "date": "2027-12-08",
+          "marketPrice": 53.7,
+          "nav": 54.19,
+          "premiumDiscountPercent": -0.9
+        },
+        {
+          "date": "2027-12-09",
+          "marketPrice": 53.65,
+          "nav": 53.49,
+          "premiumDiscountPercent": 0.3
+        },
+        {
+          "date": "2027-12-10",
+          "marketPrice": 54.75,
+          "nav": 54.49,
+          "premiumDiscountPercent": 0.48
+        },
+        {
+          "date": "2027-12-11",
+          "marketPrice": 49.9,
+          "nav": 50.43,
+          "premiumDiscountPercent": -1.05
+        },
+        {
+          "date": "2027-12-14",
+          "marketPrice": 49.31,
+          "nav": 49.3,
+          "premiumDiscountPercent": 0.02
+        },
+        {
+          "date": "2027-12-15",
+          "marketPrice": 47.96,
+          "nav": 48.05,
+          "premiumDiscountPercent": -0.19
+        },
+        {
+          "date": "2027-12-16",
+          "marketPrice": 50.6,
+          "nav": 50.23,
+          "premiumDiscountPercent": 0.74
+        },
+        {
+          "date": "2027-12-17",
+          "marketPrice": 53,
+          "nav": 52.83,
+          "premiumDiscountPercent": 0.32
+        },
+        {
+          "date": "2027-12-18",
+          "marketPrice": 52.4,
+          "nav": 52.41,
+          "premiumDiscountPercent": -0.02
+        },
+        {
+          "date": "2027-12-21",
+          "marketPrice": 53.7,
+          "nav": 53.74,
+          "premiumDiscountPercent": -0.07
+        },
+        {
+          "date": "2027-12-22",
+          "marketPrice": 52.25,
+          "nav": 52.39,
+          "premiumDiscountPercent": -0.27
+        },
+        {
+          "date": "2027-12-23",
+          "marketPrice": 49.46,
+          "nav": 49.59,
+          "premiumDiscountPercent": -0.26
+        },
+        {
+          "date": "2027-12-24",
+          "marketPrice": 50.6,
+          "nav": 50.63,
+          "premiumDiscountPercent": -0.06
+        },
+        {
+          "date": "2027-12-28",
+          "marketPrice": 50.2,
+          "nav": 50.18,
+          "premiumDiscountPercent": 0.04
+        },
+        {
+          "date": "2027-12-29",
+          "marketPrice": 52.15,
+          "nav": 52.17,
+          "premiumDiscountPercent": -0.04
+        },
+        {
+          "date": "2027-12-30",
+          "marketPrice": 52.05,
+          "nav": 52.18,
+          "premiumDiscountPercent": -0.25
+        },
+        {
+          "date": "2027-12-31",
+          "marketPrice": 51.9,
+          "nav": 52.08,
+          "premiumDiscountPercent": -0.35
         }
       ],
       "latest": {
-        "date": "2026-12-31",
+        "date": "2027-12-31",
         "marketPrice": 51.9,
         "nav": 52.08,
         "premiumDiscountPercent": -0.35
@@ -4883,10 +5957,184 @@
           "marketPrice": 71.25,
           "nav": 69.47,
           "premiumDiscountPercent": 2.56
+        },
+        {
+          "date": "2027-11-19",
+          "marketPrice": 71,
+          "nav": 68.72,
+          "premiumDiscountPercent": 3.32
+        },
+        {
+          "date": "2027-11-20",
+          "marketPrice": 67,
+          "nav": 61.33,
+          "premiumDiscountPercent": 9.25
+        },
+        {
+          "date": "2027-11-23",
+          "marketPrice": 65.1,
+          "nav": 69.79,
+          "premiumDiscountPercent": -6.72
+        },
+        {
+          "date": "2027-11-24",
+          "marketPrice": 71.1,
+          "nav": 64.47,
+          "premiumDiscountPercent": 10.28
+        },
+        {
+          "date": "2027-11-25",
+          "marketPrice": 63.25,
+          "nav": 64.4,
+          "premiumDiscountPercent": -1.79
+        },
+        {
+          "date": "2027-11-26",
+          "marketPrice": 65.85,
+          "nav": 64.4,
+          "premiumDiscountPercent": 2.25
+        },
+        {
+          "date": "2027-11-27",
+          "marketPrice": 67.45,
+          "nav": 67.02,
+          "premiumDiscountPercent": 0.64
+        },
+        {
+          "date": "2027-11-30",
+          "marketPrice": 68.6,
+          "nav": 68.8,
+          "premiumDiscountPercent": -0.29
+        },
+        {
+          "date": "2027-12-01",
+          "marketPrice": 69.35,
+          "nav": 72.07,
+          "premiumDiscountPercent": -3.77
+        },
+        {
+          "date": "2027-12-02",
+          "marketPrice": 69.85,
+          "nav": 70.35,
+          "premiumDiscountPercent": -0.71
+        },
+        {
+          "date": "2027-12-03",
+          "marketPrice": 70.9,
+          "nav": 72.93,
+          "premiumDiscountPercent": -2.78
+        },
+        {
+          "date": "2027-12-04",
+          "marketPrice": 69.45,
+          "nav": 68.46,
+          "premiumDiscountPercent": 1.45
+        },
+        {
+          "date": "2027-12-07",
+          "marketPrice": 67.05,
+          "nav": 65.63,
+          "premiumDiscountPercent": 2.16
+        },
+        {
+          "date": "2027-12-08",
+          "marketPrice": 66.95,
+          "nav": 65.23,
+          "premiumDiscountPercent": 2.64
+        },
+        {
+          "date": "2027-12-09",
+          "marketPrice": 64.25,
+          "nav": 67.48,
+          "premiumDiscountPercent": -4.79
+        },
+        {
+          "date": "2027-12-10",
+          "marketPrice": 66.6,
+          "nav": 64.31,
+          "premiumDiscountPercent": 3.56
+        },
+        {
+          "date": "2027-12-11",
+          "marketPrice": 63.55,
+          "nav": 67.19,
+          "premiumDiscountPercent": -5.42
+        },
+        {
+          "date": "2027-12-14",
+          "marketPrice": 66.7,
+          "nav": 65.01,
+          "premiumDiscountPercent": 2.6
+        },
+        {
+          "date": "2027-12-15",
+          "marketPrice": 65.75,
+          "nav": 64.85,
+          "premiumDiscountPercent": 1.39
+        },
+        {
+          "date": "2027-12-16",
+          "marketPrice": 66.6,
+          "nav": 68.62,
+          "premiumDiscountPercent": -2.94
+        },
+        {
+          "date": "2027-12-17",
+          "marketPrice": 69.95,
+          "nav": 74.56,
+          "premiumDiscountPercent": -6.18
+        },
+        {
+          "date": "2027-12-18",
+          "marketPrice": 71.85,
+          "nav": 74.57,
+          "premiumDiscountPercent": -3.65
+        },
+        {
+          "date": "2027-12-21",
+          "marketPrice": 74.75,
+          "nav": 73.98,
+          "premiumDiscountPercent": 1.04
+        },
+        {
+          "date": "2027-12-22",
+          "marketPrice": 72.4,
+          "nav": 70.82,
+          "premiumDiscountPercent": 2.23
+        },
+        {
+          "date": "2027-12-23",
+          "marketPrice": 69.75,
+          "nav": 71.94,
+          "premiumDiscountPercent": -3.04
+        },
+        {
+          "date": "2027-12-24",
+          "marketPrice": 71.75,
+          "nav": 71.22,
+          "premiumDiscountPercent": 0.74
+        },
+        {
+          "date": "2027-12-28",
+          "marketPrice": 70.0,
+          "nav": 71.75,
+          "premiumDiscountPercent": -2.44
+        },
+        {
+          "date": "2027-12-29",
+          "marketPrice": 72.05,
+          "nav": 70.35,
+          "premiumDiscountPercent": 2.42
+        },
+        {
+          "date": "2027-12-30",
+          "marketPrice": 71.25,
+          "nav": 69.47,
+          "premiumDiscountPercent": 2.56
         }
       ],
       "latest": {
-        "date": "2026-12-30",
+        "date": "2027-12-30",
         "marketPrice": 71.25,
         "nav": 69.47,
         "premiumDiscountPercent": 2.56
